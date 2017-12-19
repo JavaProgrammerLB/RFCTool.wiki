@@ -1,4 +1,4 @@
-### Target ./*.py Rather than python *.py
+### Target: ./*.py Rather than python *.py
 ```shell
 ./rfc_downloader.py   <-  python rfc_downloader.py
 ```
