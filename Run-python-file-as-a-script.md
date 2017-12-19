@@ -3,7 +3,7 @@
 ./rfc_downloader.py   <-  python rfc_downloader.py
 ```
 
-#### update shebang in line one to declare interpreter, my shebang is:
+#### 1.Update shebang in line one to declare interpreter, my shebang is:
 ```python
 #!/usr/local/bin/python3
 ```
@@ -13,7 +13,7 @@ change to your pytho3's path,such as:
 #!/usr/local/python
 ```
 
-#### Add Executable permissions
+#### 2.Add Executable permissions
 ```shell
 sudo chmod +x rfc_downloader.py
 ```
